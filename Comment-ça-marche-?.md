@@ -102,7 +102,7 @@ Tracteur fait une grande partie du travail, mais certaines choses ne dépendent 
 
 **Le PDF produit est balisé** (titres, listes, liens, ordre de lecture, langue, titre du document). Une vérification avec l'outil libre veraPDF sur des tracts types a donné « conforme PDF/UA-1 ». Cela garantit la structure, pas la pertinence des textes alternatifs.
 
-### Les chartes
+## Les chartes
 
 **Une charte rassemble l'identité graphique** : nom de l'organisation, logo, couleurs, coordonnées, en-tête, pied de page, polices. Un compte peut avoir plusieurs chartes (par exemple une par type de document), et la charte par défaut est celle qui s'ouvre dans l'éditeur.
 
